@@ -1,6 +1,6 @@
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/73068658/216972463-55b025a2-1e45-404d-9f78-d3362f18ea06.gif" width="300" height="300"/>
+<img src="https://user-images.githubusercontent.com/73068658/216978558-b28543d0-1404-44af-960b-7e715111e7a2.gif" width="300" height="300"/>
 </p>
 
 Trabajo de laboratorio de Sistemas de Gestión de Información (GSI) relacionada con el tema del GPS llamada **METEOGPS**.
