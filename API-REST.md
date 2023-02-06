@@ -81,5 +81,180 @@ Proporciona una imagen de la ruta partiendo de una latitud y longitud inicial ha
 
 Como resultado se obtiene una image.
 
+## Tiempo
 
+Petición que nos proporciona el tiempo de una localización, por nombre o por longitud y latitud.
+
+### Url
+
+`https://api.weatherapi.com/v1/forecast.json?key=&q=&days=1&aqi=yes&alerts=yes`
+
+| **Variable** | **Descripción**                                               |
+|--------------|---------------------------------------------------------------|
+| key          | Valor de la api que proporciona permisos para hacer consultas |
+| q            | Valor, ciudad, código postal, longitud/latitud                |
+| days         | Número de días que queremos el prónostico                     |
+
+### Resultado
+``` json
+{
+    "location": {
+        "name": "string",
+        "region": "string",
+        "country": "string",
+        "lat": 0,
+        "lon": 0,
+        "tz_id": "string",
+        "localtime_epoch": 0,
+        "localtime": "string"
+    },
+    "current": {
+        "last_updated_epoch": 0,
+        "last_updated": "string",
+        "temp_c": 0,
+        "temp_f": 0,
+        "is_day": 1,
+        "condition": {
+            "text": "string",
+            "icon": "string",
+            "code": 0
+        },
+        "wind_mph": 0,
+        "wind_kph": 0,
+        "wind_degree": 0,
+        "wind_dir": "string",
+        "pressure_mb": 0,
+        "pressure_in": 0,
+        "precip_mm": 0,
+        "precip_in": 0,
+        "humidity": 0,
+        "cloud": 0,
+        "feelslike_c": 0,
+        "feelslike_f": 0,
+        "vis_km": 0,
+        "vis_miles": 0,
+        "uv": 0,
+        "gust_mph": 0,
+        "gust_kph": 0,
+        "air_quality": {
+            "co": 0,
+            "no2": 0,
+            "o3": 0,
+            "so2": 0,
+            "pm2_5": 0,
+            "pm10": 0,
+            "us-epa-index": 0,
+            "gb-defra-index": 0
+        }
+    },
+    "forecast": {
+        "forecastday": [
+            {
+                "date": "2023-02-06",
+                "date_epoch": 0,
+                "day": {
+                    "maxtemp_c": 0,
+                    "maxtemp_f": 0,
+                    "mintemp_c": 0,
+                    "mintemp_f": 0,
+                    "avgtemp_c": 0,
+                    "avgtemp_f": 0,
+                    "maxwind_mph": 0,
+                    "maxwind_kph": 0,
+                    "totalprecip_mm": 0,
+                    "totalprecip_in": 0,
+                    "totalsnow_cm": 0,
+                    "avgvis_km": 0,
+                    "avgvis_miles": 0,
+                    "avghumidity": 0,
+                    "daily_will_it_rain": 0,
+                    "daily_chance_of_rain": 0,
+                    "daily_will_it_snow": 0,
+                    "daily_chance_of_snow": 0,
+                    "condition": {
+                        "text": "string",
+                        "icon": "string",
+                        "code": 1000
+                    },
+                    "uv": 0,
+                    "air_quality": {
+                        "co": 0,
+                        "no2": 0,
+                        "o3": 0,
+                        "so2": 0,
+                        "pm2_5": 0,
+                        "pm10": 0,
+                        "us-epa-index": 0,
+                        "gb-defra-index": 0
+                    }
+                },
+                "astro": {
+                    "sunrise": "08:18 AM",
+                    "sunset": "06:39 PM",
+                    "moonrise": "07:21 PM",
+                    "moonset": "09:03 AM",
+                    "moon_phase": "Waning Gibbous",
+                    "moon_illumination": "100",
+                    "is_moon_up": 0,
+                    "is_sun_up": 0
+                },
+                "hour": [
+                    {
+                        "time_epoch": 0,
+                        "time": "0",
+                        "temp_c": 0,
+                        "temp_f": 0,
+                        "is_day": 0,
+                        "condition": {
+                            "text": "string",
+                            "icon": "string",
+                            "code": 1000
+                        },
+                        "wind_mph": 0,
+                        "wind_kph": 0,
+                        "wind_degree": 0,
+                        "wind_dir": "string",
+                        "pressure_mb": 0,
+                        "pressure_in": 0,
+                        "precip_mm": 0,
+                        "precip_in": 0,
+                        "humidity": 0,
+                        "cloud": 0,
+                        "feelslike_c": 0,
+                        "feelslike_f": 0,
+                        "windchill_c": 0,
+                        "windchill_f": 0,
+                        "heatindex_c": 0,
+                        "heatindex_f": 0,
+                        "dewpoint_c": 0,
+                        "dewpoint_f": 0,
+                        "will_it_rain": 0,
+                        "chance_of_rain": 0,
+                        "will_it_snow": 0,
+                        "chance_of_snow": 0,
+                        "vis_km": 0,
+                        "vis_miles": 0,
+                        "gust_mph": 0,
+                        "gust_kph": 0,
+                        "uv": 0,
+                        "air_quality": {
+                            "co": 0,
+                            "no2": 0,
+                            "o3": 0,
+                            "so2": 0,
+                            "pm2_5": 0,
+                            "pm10": 0,
+                            "us-epa-index": 0,
+                            "gb-defra-index": 0
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "alerts": {
+        "alert": []
+    }
+}
+```
 
