@@ -1,4 +1,4 @@
-La aplicación se ha desarrollado utilizando los diferentes servicios de localización que proporciona la API-REST `hereapi`. Las llamadas utlizadas son:
+La aplicación se ha desarrollado utilizando los diferentes servicios de localización que proporciona la API-REST [hereapi](https://developer.here.com/documentation#services). Las llamadas utlizadas son:
 
 
 ## Localización:
