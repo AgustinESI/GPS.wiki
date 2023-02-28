@@ -11,8 +11,3 @@ Descripción completa del sistema.
 
 ## [Llamadas](https://github.com/AgustinESI/GPS/wiki/API-REST) 
 Llamadas utilizadas a las diferntes API-REST que proporciona la información necesaria para el desarrollo de la aplicación.
-
-## [Manual de uso](https://github.com/AgustinESI/GPS/wiki/Manual-de-uso)
-Manual de uso de la aplicación
-
-## [Manual de instalación](https://github.com/AgustinESI/GPS/wiki/Manual-de-instalaci%C3%B3n)
