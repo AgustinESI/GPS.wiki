@@ -1,1 +1,0 @@
-Entrada para el manual de instalación.
