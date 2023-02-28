@@ -1,13 +1,39 @@
 # Descripción del sistema
 
+# Arquitectura
+
+---
+
+Los principales componentes son:
+
+- **Dispositivo móvil**: Este es el dispositivo utilizado por el usuario para acceder al sistema de localización. Puede ser un teléfono inteligente, una tableta u otro dispositivo móvil con capacidad de conexión a internet y GPS. Al usar un teléfono móvil en lugar de un emulador que proporciona el propio android studio facilita la captura de localizaciones reales, el emulador la simula.
+- **API REST**: La API REST es el mecanismo utilizado para la obteción de los datos de las rutas, del tiempo…
+- **Aplicación móvil**: La propia aplicación desarrollada para que el usuario pueda acceder al sistema de localización.
+
+No se utilzian servidores ni base de datos ya que todos los datos se obtienen directamente de las ya mencionadas API REST.
+
+# Software
+
+---
+
+El sofware usado para el desarrollo de la aplicación es:
+
+- **Android Studio** `2022.1.1`: Para el desarrollo de la aplicación en android.
+- **Visual Studio Code** `1.75.1`: Como editor de texto auxiliar para agilizar la codificación del sistema.
+- **Postman** `v10.10.3` : Para el desarrollo de las llamadas en postman.
+
+# Módulos
+
+---
+
 El sistema esta formado por 4 diferentes módulos:
 
-- Generación de una ruta. Teniendo en cuenta la localización actual insertamos el lugar de destino.
-- Tiempo, calcula el tiempo de la localización actual o de una seleccionada.
-- Galería, calcula la posición y dirección de una imagen seleccionada desde la galeria.
-- Gasolineras, búsqueda de las gasolineras por proximidad en función de la localización actual.
+- **Generación de una ruta**. Teniendo en cuenta la localización actual insertamos el lugar de destino.
+- **Tiempo**, calcula el tiempo de la localización actual o de una seleccionada.
+- **Galería**, calcula la posición y dirección de una imagen seleccionada desde la galeria.
+- **Gasolineras**, búsqueda de las gasolineras por proximidad en función de la localización actual.
 
-## Ruta
+## **Generación de una ruta**
 
 ---
 
@@ -19,23 +45,29 @@ Si en el buscador introducimos una dirección se realizará un cálculo proporci
 - Listado de todas las indicaciones necesarias para llegar al destino.
 - Imagen de la ruta desde el inicio hasta el punto definido como destino.
 
-![1](https://user-images.githubusercontent.com/73068658/221570275-d58118ac-21c7-4f41-944b-f982f2101f6b.jpg)
 
-Cálculo de la localización actual, se introduce el destino.
-![2](https://user-images.githubusercontent.com/73068658/221570361-7fc83611-341a-4499-bdcb-4493deceadc4.jpg)
-![4](https://user-images.githubusercontent.com/73068658/221570380-aa1de82b-bc46-457b-ada8-e703b0d8963c.jpg)
-![3](https://user-images.githubusercontent.com/73068658/221570399-d600757e-da5e-4f56-bf1e-2cc31fd18c61.jpg)
+<p align="center">
+| <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221951874-f5003197-23a8-4707-973c-8bb28c0782cc.jpg" width="230" height="488"/></p> |
+|:--:|
+| *Perro durmiendo* |
 
 
-Se calcula las indicaciones para llegar al destino y hora estimada de llegada.
+</p>
 
-![2.jpg](Descripcio%CC%81n%20del%20sistema%20345bdba2513a4761a87522226bdf6fbc/2.jpg)
 
-Se realiza la busqueda del destino y se proporcionan diferentes soluciones.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73068658/221951874-f5003197-23a8-4707-973c-8bb28c0782cc.jpg" width="230" height="488"/>
+<img src="https://user-images.githubusercontent.com/73068658/221952509-8b6838ca-2923-4647-85a8-b0f0066cff12.jpg" width="230" height="488"/>
+<img src="https://user-images.githubusercontent.com/73068658/221952516-dd165c33-94c0-4c62-a9cf-a8e330376f6b.jpg" width="230" height="488"/>
+<img src="https://user-images.githubusercontent.com/73068658/221952513-f85f6816-a6dd-4567-b69f-a807a040b48f.jpg" width="230" height="488"/>
+</p>
 
-![3.jpg](Descripcio%CC%81n%20del%20sistema%20345bdba2513a4761a87522226bdf6fbc/3.jpg)
 
-Fin de las indicaciones y generación del mapa de la ruta desde el inicio hasta el punto definido.
+
+- Cálculo de la localización actual, se introduce el destino. (Imagen 1)
+- Se calcula las indicaciones para llegar al destino y hora estimada de llegada. (Imagen 2)
+- Se realiza la búsqueda del destino y se proporcionan diferentes soluciones. (Imagen 3)
+- Fin de las indicaciones y generación del mapa de la ruta desde el inicio hasta el punto definido. (Imagen 4)
 
 ## Tiempo
 
@@ -43,12 +75,17 @@ Fin de las indicaciones y generación del mapa de la ruta desde el inicio hasta 
 
 Cuando entramos en la pestaña del tiempo al igual que pasa en la pestaña de ruta se comprueba que tenemos la localización encendida. Entonces muestra el tiempo y el pronóstico del día de hoy de la localización actual, aunque se puede realizar búsquedas de un lugar concreto.
 
-![7.jpg](Descripcio%CC%81n%20del%20sistema%20345bdba2513a4761a87522226bdf6fbc/7.jpg)
+
+
+| <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221953792-b9fb4174-e7bb-4cde-bac6-8466a2ddc20c.jpg" width="230" height="488"/></p> |
+|:--:|
+| *Módulo del tiempo* |
+
 
 - En la parte superior se muestra la ciudad/localización.
-- A continuación un búscador donde poder introducir diferentes ciudades.
+- A continuación un buscador donde poder introducir diferentes ciudades.
 - En el centro de la pantalla se muestra la temperatura en grados celcius.
-- Al final de la pantalla un listado en formato horizontal con el pronostico para las proximas horas, desglosado por horas, grados y velocidad del viento en kilometros hora.
+- Al final de la pantalla un listado en formato horizontal con el pronóstico para las próximas horas, desglosado por horas, grados y velocidad del viento en kilómetros hora.
 
 ## Gasolineras
 
