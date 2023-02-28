@@ -46,28 +46,10 @@ Si en el buscador introducimos una dirección se realizará un cálculo proporci
 - Imagen de la ruta desde el inicio hasta el punto definido como destino.
 
 
-<p align="center">
-| <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221951874-f5003197-23a8-4707-973c-8bb28c0782cc.jpg" width="230" height="488"/></p> |
-|:--:|
-| *Perro durmiendo* |
+| <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221951874-f5003197-23a8-4707-973c-8bb28c0782cc.jpg" width="230" height="488"/></p> | <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221952509-8b6838ca-2923-4647-85a8-b0f0066cff12.jpg" width="230" height="488"/></p> | <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221952516-dd165c33-94c0-4c62-a9cf-a8e330376f6b.jpg" width="230" height="488"/></p> | <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221952513-f85f6816-a6dd-4567-b69f-a807a040b48f.jpg" width="230" height="488"/></p> |
+| :--:                                                                                                                                                              | :--:                                                                                                                                                              | :--:                                                                                                                                                              | :--:                                                                                                                                                              |
+| *Cálculo de la localización actual, se introduce el destino*                                                                                                      | *Se calcula las indicaciones para llegar al destino y hora estimada de llegada.*                                                                                  | *Se realiza la búsqueda del destino y se proporcionan diferentes soluciones.*                                                                                     | *Fin de las indicaciones y generación del mapa de la ruta desde el inicio hasta el punto definido.*                                                               |
 
-
-</p>
-
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/73068658/221951874-f5003197-23a8-4707-973c-8bb28c0782cc.jpg" width="230" height="488"/>
-<img src="https://user-images.githubusercontent.com/73068658/221952509-8b6838ca-2923-4647-85a8-b0f0066cff12.jpg" width="230" height="488"/>
-<img src="https://user-images.githubusercontent.com/73068658/221952516-dd165c33-94c0-4c62-a9cf-a8e330376f6b.jpg" width="230" height="488"/>
-<img src="https://user-images.githubusercontent.com/73068658/221952513-f85f6816-a6dd-4567-b69f-a807a040b48f.jpg" width="230" height="488"/>
-</p>
-
-
-
-- Cálculo de la localización actual, se introduce el destino. (Imagen 1)
-- Se calcula las indicaciones para llegar al destino y hora estimada de llegada. (Imagen 2)
-- Se realiza la búsqueda del destino y se proporcionan diferentes soluciones. (Imagen 3)
-- Fin de las indicaciones y generación del mapa de la ruta desde el inicio hasta el punto definido. (Imagen 4)
 
 ## Tiempo
 
@@ -76,11 +58,13 @@ Si en el buscador introducimos una dirección se realizará un cálculo proporci
 Cuando entramos en la pestaña del tiempo al igual que pasa en la pestaña de ruta se comprueba que tenemos la localización encendida. Entonces muestra el tiempo y el pronóstico del día de hoy de la localización actual, aunque se puede realizar búsquedas de un lugar concreto.
 
 
+<div style="margin: 0 auto;" align="center">
 
 | <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221953792-b9fb4174-e7bb-4cde-bac6-8466a2ddc20c.jpg" width="230" height="488"/></p> |
 |:--:|
 | *Módulo del tiempo* |
 
+</div>
 
 - En la parte superior se muestra la ciudad/localización.
 - A continuación un buscador donde poder introducir diferentes ciudades.
