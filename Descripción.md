@@ -132,10 +132,19 @@ Se muestra la siguiente información:
 
 Por defecto se muestran las gasolineras a menos de 10 Km con la posibilidad de aumentar el rango usando el slider. En la parte inferior se muestra un mapa con todas las gasolineras que se han encontrado.
 
-![6.jpg](Descripcio%CC%81n%20del%20sistema%20345bdba2513a4761a87522226bdf6fbc/6.jpg)
+<div style="margin: 0 auto;" align="center">
 
-Localización actual y listado de gasolineras por proximidad. Por defecto el rango de búsqueda es de 10
+| <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221958508-216b6a62-b454-4661-8346-596c63805546.jpg" width="230" height="488"/></p> | <p align="center"><img src="https://user-images.githubusercontent.com/73068658/221958493-c3fa4e26-b75c-4266-8cc2-45b6989c8808.jpg" width="230" height="488"/></p> |
+| :--:                                                                                                                                                              | :--:                                                                                                                                                              |
+| <p><i>Localización actual y listado de gasolineras por proximidad. <br> Por defecto el rango de búsqueda es de 10.</i></p>                                        | *Mapa con todas las gasolineras.*                                                                                                                                 |
 
-![5.jpg](Descripcio%CC%81n%20del%20sistema%20345bdba2513a4761a87522226bdf6fbc/5.jpg)
+</div>
 
-Mapa con todas las gasolineras.
+
+
+
+
+
+
+
+
