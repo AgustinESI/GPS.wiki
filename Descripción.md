@@ -2,8 +2,6 @@
 
 # Arquitectura
 
----
-
 Los principales componentes son:
 
 - **Dispositivo móvil**: Este es el dispositivo utilizado por el usuario para acceder al sistema de localización. Puede ser un teléfono inteligente, una tableta u otro dispositivo móvil con capacidad de conexión a internet y GPS. Al usar un teléfono móvil en lugar de un emulador que proporciona el propio android studio facilita la captura de localizaciones reales, el emulador la simula.
@@ -14,8 +12,6 @@ No se utilzian servidores ni base de datos ya que todos los datos se obtienen di
 
 # Software
 
----
-
 El sofware usado para el desarrollo de la aplicación es:
 
 - **Android Studio** `2022.1.1`: Para el desarrollo de la aplicación en android.
@@ -23,8 +19,6 @@ El sofware usado para el desarrollo de la aplicación es:
 - **Postman** `v10.10.3` : Para el desarrollo de las llamadas en postman.
 
 # Módulos
-
----
 
 El sistema esta formado por 4 diferentes módulos:
 
@@ -35,7 +29,6 @@ El sistema esta formado por 4 diferentes módulos:
 
 ## **Generación de una ruta**
 
----
 
 En la pestaña de ruta, en un primer momento comprueba si está habilitada geolocalización del teléfono y si tiene permisos para poder usar la localización, una vez confirmadas se calcula la localización actual, rellenando los datos de la parte superior.
 
@@ -52,8 +45,6 @@ Si en el buscador introducimos una dirección se realizará un cálculo proporci
 
 
 ## Tiempo
-
----
 
 Cuando entramos en la pestaña del tiempo al igual que pasa en la pestaña de ruta se comprueba que tenemos la localización encendida. Entonces muestra el tiempo y el pronóstico del día de hoy de la localización actual, aunque se puede realizar búsquedas de un lugar concreto.
 
@@ -72,8 +63,6 @@ Cuando entramos en la pestaña del tiempo al igual que pasa en la pestaña de ru
 - Al final de la pantalla un listado en formato horizontal con el pronóstico para las próximas horas, desglosado por horas, grados y velocidad del viento en kilómetros hora.
 
 ## Gasolineras
-
----
 
 Al igual que ocurren en el resto de apartados se comprueba que se tenga la localización activada y que la aplicación tenga permisos sobre esta. En función de la localización actual se comprueban las gasolineras próximas.
 
