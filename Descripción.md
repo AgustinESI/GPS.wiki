@@ -130,7 +130,24 @@ Por defecto se muestran las gasolineras a menos de 10 Km con la posibilidad de a
 </div>
 
 
+## Galeria
 
+A diferencia del resto de secciones, en esta no se hace uso de forma directa de la geolocalización actual del sistema, la interfaz consta de:
+
+* Imagen seleccionada.
+* Texto donde se representa la localización.
+* Botón para abrir la galería.
+* Imagen de un mapa que muestra donde fue tomada la imagen.
+
+Abriendo la galería y seleccionando una imagen se recogen los metadatos de ésta y se calcula la localización y un mapa del punto exacto donde ha sido tomada la fotografía.
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://user-images.githubusercontent.com/73068658/223712782-e244167c-865b-4057-ab0a-c7b74adec19a.jpg" width="230" height="488"/></p> |
+|:--:|
+| *Módulo de galeria* |
+
+</div>
 
 
 
