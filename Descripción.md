@@ -153,7 +153,9 @@ Abriendo la galería y seleccionando una imagen se recogen los metadatos de ést
 
 </div>
 
+## Trayectoria
 
+La pestaña consiste en calcular la una trayectoria de forma física, al hacer click en el botón de 'Iniciar Ruta' se comienza a calcular la localización cada 15 segundos, una vez pulsado 'Detener Ruta' se genera un mapa con la trayectoria seguida.
 
 
 
