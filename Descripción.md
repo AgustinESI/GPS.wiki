@@ -155,7 +155,8 @@ Abriendo la galería y seleccionando una imagen se recogen los metadatos de ést
 
 ## Trayectoria
 
-La pestaña consiste en calcular la una trayectoria de forma física, al hacer click en el botón de 'Iniciar Ruta' se comienza a calcular la localización cada 15 segundos, una vez pulsado 'Detener Ruta' se genera un mapa con la trayectoria seguida.
+La pestaña consiste en calcular la una trayectoria de forma física, al hacer click en el botón de `Iniciar Ruta` se comienza a calcular la localización cada 15 segundos, una vez pulsado `Detener Ruta` se genera un mapa con la trayectoria seguida.
+Para poder realizar esto es necesario la creación de un hilo que de forma secundaria recoja la localización actual que se va guardando en una lista y para terminar se realiza una línea uniendo las localizaciones que se han ido calculando cada 15 segundos. El tiempo debe ser pequeño debido a que si se calcula cada mucho tiempo al realizar el trazado se superpondrá por encima de edificios.
 
 
 
