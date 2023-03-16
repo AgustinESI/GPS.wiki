@@ -20,12 +20,13 @@ El sofware usado para el desarrollo de la aplicación es:
 
 # Módulos
 
-El sistema esta formado por 4 diferentes módulos:
+El sistema esta formado por 5 diferentes módulos:
 
 - **Generación de una ruta**. Teniendo en cuenta la localización actual insertamos el lugar de destino.
 - **Tiempo**, calcula el tiempo de la localización actual o de una seleccionada.
 - **Galería**, calcula la posición y dirección de una imagen seleccionada desde la galeria.
 - **Gasolineras**, búsqueda de las gasolineras por proximidad en función de la localización actual.
+- **Trayecto**, calcula la ruta recorrida de forma física.
 
 ## **Generación de una ruta**
 
