@@ -59,7 +59,10 @@ La primera idea fue la de desarrollar un GPS que partiendo de un origen se pudie
 
 Para ello estudiamos las diferentes librerias que había. Encontramos la que más se adaptaba a nuestras necesidades. GMP (Google Maps Platform) que pese a ser gratuita, hasta un máximo de peticiones te obliga a introducir la cuenta bancaria como se puede observar en la siguiente imagen:
 
-![1](https://user-images.githubusercontent.com/73068658/226684163-ec1a82f0-4e2b-42ac-bfff-b34784de1c68.png)
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73068658/226684163-ec1a82f0-4e2b-42ac-bfff-b34784de1c68.png" width="298" height="374"/>
+</p>
 
 Por lo tanto decidimos introducir pequeñas funcionalidades:
 * Generación de una ruta desde un origen a un destino, mostrando las indicaciones necesarias para llegar al destino.
