@@ -278,6 +278,26 @@ La pestaña consiste en calcular la una trayectoria de forma física, al hacer c
 Para poder realizar esto es necesario la creación de un hilo que de forma secundaria recoja la localización actual que se va guardando en una lista y para terminar se realiza una línea uniendo las localizaciones que se han ido calculando cada 15 segundos. El tiempo debe ser pequeño debido a que si se calcula cada mucho tiempo al realizar el trazado se superpondrá por encima de edificios.
 
 
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://user-images.githubusercontent.com/73068658/226715433-cf5e83f8-c8f8-4109-9cde-8b9d13de947f.jpg" width="230" height="488"/></p> | <p align="center"><img src="https://user-images.githubusercontent.com/73068658/226715431-ee846fed-1067-4531-8d1e-07a38fc66ced.jpg" width="230" height="488"/></p> |
+| :--:                                                                                                                                                              | :--:                                                                                                                                                              |
+| <p><i>Interfaz inicial con el botón de iniciar.</i></p>                                        | *Realizando el cálculo de la ruta*                                                                                                                                 |
+
+</div>
+
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://user-images.githubusercontent.com/73068658/226715435-aa093233-6c5d-47ec-98fd-9341ad4a080f.jpg" width="230" height="488"/></p> | <p align="center"><img src="https://user-images.githubusercontent.com/73068658/226715437-e21bd459-5096-4056-b9bd-91b0ae462f2e.jpg" width="230" height="488"/></p> |
+| :--:                                                                                                                                                              | :--:                                                                                                                                                              |
+| <p><i>Tras calcular el trayecto se genera el mapa.</i></p>                                        | *Posibilidad de ampliar el mapa*                                                                                                                                 |
+
+</div>
+
+
+
+
 <p align="right">(<a href="#top" style="bottom: 20px; right: 0;">Back to top ↑</a>)</p>
 
 <h1 id="api-rest">4. API-REST</h1>
